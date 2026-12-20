@@ -151,7 +151,7 @@ oturumlarından farklı bir oturumda (farklı kamera konumu ve ışık) çekilmi
 
 ## Demo videosu
 
-[YouTube bağlantısı]
+[Canlı demo videosu (YouTube)](https://youtu.be/OKudfmx2EoQ): T3-GEM-O1 üzerinde IMX219 kamerayla, TIDL hızlandırıcıda kesintisiz canlı çalışma (89 sn).
 
 ## Bu yarışmadaki katkı
 
