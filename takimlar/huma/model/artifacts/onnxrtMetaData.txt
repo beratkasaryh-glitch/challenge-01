@@ -1,0 +1,7 @@
+numGraphNodes=22
+0:subGraphName=subgraph_0
+0:numInputs=1
+0:numOutputs=1
+0:inputIdx=0
+0:inDataNames=goruntu
+0:outDataNames=oranlar

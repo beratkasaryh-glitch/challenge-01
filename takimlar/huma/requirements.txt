@@ -1,0 +1,1 @@
+# Ek Python paketi gerekmez: numpy, opencv ve onnxruntime-tidl referans ortamda (t3-gem-o1-edgeai 11.0) hazır gelir.
