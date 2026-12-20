@@ -166,8 +166,8 @@ uygulaması, değerlendirme), hata ayıklama ve README taslağı için kullanıl
 
 - **Takım:** huma
 - **Takım Kaptanı:** beratkasaryh-glitch
-- **Üyeler:** beratkasaryh-glitch
-- **Danışman:** yok
+- **Üyeler:** beratkasaryh-glitch,dogukanguv-del,furkankorkmaz67500-lgtm,mustafa03ayberk-design,mecubukcu
+- **Danışman:** var
 - **Lisans:** Bu repodaki çalışmalar referans repodaki lisans koşullarına tabidir; [LICENSE](LICENSE) dosyasına bakın.
 - **Üçüncü taraf model, veri seti ve kütüphaneler:**
   - [Mixbox](https://github.com/scrtwpns/mixbox) (Secret Weapons), **CC BY-NC 4.0** (yalnızca ticari olmayan
